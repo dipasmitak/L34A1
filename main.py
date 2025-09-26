@@ -1,0 +1,5 @@
+print("Hi Guys, I am Dipasmita and I love doing new things.")
+print("I am currently studying in 11th grade.")
+print("I live in Guwahati, Assam.")
+print("I love singing and dancing.")
+print("I even do Mandala Art.")
